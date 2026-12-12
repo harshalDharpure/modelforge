@@ -2,13 +2,30 @@
 
 Train a tiny linear regression model on a fictional dataset and inspect measured errors.
 
-> **Status: local interview prototype.** Small CPU training exercise only: no model registry, LLM fine-tuning, real datasets, or deployment pipeline.
+> **Status: live interview prototype.** [Open the demo](https://modelforge-iota.vercel.app/). Small CPU training exercise only: no model registry, LLM fine-tuning, real datasets, or deployment pipeline.
 
 ## Run locally
 
 Requires Python 3.10 or newer and no external dependencies. Run `python app.py`, then open http://127.0.0.1:8000. Run `python -m unittest -v` for the scenario tests.
 
-The public handler supports only predefined fictional scenarios. It stores no data and performs no external actions. It has not yet been deployed or verified.
+The public handler supports only predefined fictional scenarios. It stores no data and performs no external actions. On 13 December 2026, the public page and both predefined backend scenarios were checked. This is not a production system.
+
+## What to show an interviewer
+
+1. Open the live demo and run **Untrained baseline**.
+2. Switch to **Train on synthetic examples** and compare the returned result.
+3. Explain the trade-offs: Small CPU training exercise only: no model registry, LLM fine-tuning, real datasets, or deployment pipeline.
+
+## How the demo works
+
+The page calls a Python function using one of two predefined scenarios. The function performs the calculation or policy check and returns the result as JSON; the page displays that response. No customer data or external service is involved.
+
+```mermaid
+flowchart LR
+    A[Choose fictional scenario] --> B[Python demo function]
+    B --> C[Computed result]
+    C --> D[Review result and limitations]
+```
 
 <!-- ecosystem-links:start -->
 ## Explore the ecosystem
