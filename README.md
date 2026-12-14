@@ -6,6 +6,8 @@ Train a tiny linear regression model on a fictional dataset and inspect measured
 
 ## Run locally
 
+The synthetic training example separates the dataset (`training/dataset.py`), gradient descent (`training/linear.py`) and mean squared error (`training/metrics.py`). `demo.py` connects those modules to the existing demo. This is a linear regression teaching example; it is not an LLM fine-tuning pipeline.
+
 Requires Python 3.10 or newer and no external dependencies. Run `python app.py`, then open http://127.0.0.1:8000. Run `python -m unittest -v` for the scenario tests.
 
 The public handler supports only predefined fictional scenarios. It stores no data and performs no external actions. On 13 December 2026, the public page and both predefined backend scenarios were checked. This is not a production system.

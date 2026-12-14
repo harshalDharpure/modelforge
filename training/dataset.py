@@ -1,0 +1,4 @@
+"""Fictional data for the local training demonstration."""
+
+def sample_points():
+    return [(0.0, 1.0), (1.0, 3.0), (2.0, 5.0), (3.0, 7.0)]
